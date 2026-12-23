@@ -2,79 +2,79 @@
   {
     "local_ticker": "BBAR_BA",
     "mep_ticker": "BBAR_MEP",
-    "correlation": 0.705346,
-    "avg_lag": 0.0849673202614379
+    "correlation": 0.705526,
+    "avg_lag": 0.0849118223383409
   },
   {
     "local_ticker": "BMA_BA",
     "mep_ticker": "BMA_MEP",
-    "correlation": 0.684596,
-    "avg_lag": 0.0705882352941176
+    "correlation": 0.684791,
+    "avg_lag": 0.0705421293272371
   },
   {
     "local_ticker": "CEPU_BA",
     "mep_ticker": "CEPU_MEP",
-    "correlation": 0.625015,
-    "avg_lag": 0.1039215686274509
+    "correlation": 0.625238,
+    "avg_lag": 0.1038536903984324
   },
   {
     "local_ticker": "CRES_BA",
     "mep_ticker": "CRES_MEP",
-    "correlation": 0.599572,
-    "avg_lag": 0.0509803921568627
+    "correlation": 0.599793,
+    "avg_lag": 0.0509470934030045
   },
   {
     "local_ticker": "EDN_BA",
     "mep_ticker": "EDN_MEP",
-    "correlation": 0.636162,
-    "avg_lag": 0.0601307189542483
+    "correlation": 0.636398,
+    "avg_lag": 0.0600914435009797
   },
   {
     "local_ticker": "GGAL_BA",
     "mep_ticker": "GGAL_MEP",
-    "correlation": 0.659466,
-    "avg_lag": 0.1098039215686274
+    "correlation": 0.65967,
+    "avg_lag": 0.1097322011757021
   },
   {
     "local_ticker": "IRSA_BA",
     "mep_ticker": "IRSA_MEP",
-    "correlation": 0.594213,
-    "avg_lag": 0.0784313725490196
+    "correlation": 0.594435,
+    "avg_lag": 0.0783801436969301
   },
   {
     "local_ticker": "LOMA_BA",
     "mep_ticker": "LOMA_MEP",
-    "correlation": 0.642959,
-    "avg_lag": 0.0862745098039215
+    "correlation": 0.643155,
+    "avg_lag": 0.0862181580666231
   },
   {
     "local_ticker": "PAMP_BA",
     "mep_ticker": "PAMP_MEP",
-    "correlation": 0.640805,
-    "avg_lag": 0.1183006535947712
+    "correlation": 0.640992,
+    "avg_lag": 0.1182233834095362
   },
   {
     "local_ticker": "SUPV_BA",
     "mep_ticker": "SUPV_MEP",
-    "correlation": 0.661383,
-    "avg_lag": 0.0366013071895424
+    "correlation": 0.661586,
+    "avg_lag": 0.0365774003919007
   },
   {
     "local_ticker": "TECO2_BA",
     "mep_ticker": "TECO2_MEP",
-    "correlation": 0.655379,
-    "avg_lag": 0.0967320261437908
+    "correlation": 0.655589,
+    "avg_lag": 0.0966688438928804
   },
   {
     "local_ticker": "TGSU2_BA",
     "mep_ticker": "TGSU2_MEP",
-    "correlation": 0.699447,
-    "avg_lag": 0.0797385620915032
+    "correlation": 0.69961,
+    "avg_lag": 0.0796864794252122
   },
   {
     "local_ticker": "YPFD_BA",
     "mep_ticker": "YPFD_MEP",
-    "correlation": 0.70687,
-    "avg_lag": 0.0915032679738562
+    "correlation": 0.707036,
+    "avg_lag": 0.0914435009797517
   }
 ]
